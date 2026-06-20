@@ -4,7 +4,7 @@ A modern and responsive Task Management web application built using React and Vi
 
 ## Live Demo
 
-🔗 Add your deployed frontend link here
+🔗 
 
 ---
 
@@ -86,7 +86,7 @@ src/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+git clone https://github.com/Nerd-Nikhil/Task_manager
 ```
 
 ### Navigate to Project Directory
@@ -165,7 +165,7 @@ The frontend communicates with a RESTful backend API responsible for:
 
 Backend Repository:
 
-🔗 Add your backend repository link here
+🔗 https://github.com/Nerd-Nikhil/Task_manager_backend
 
 ---
 
@@ -206,14 +206,5 @@ dist
 
 **Nikhil Kumar**
 
-GitHub: https://github.com/Nerd-Nikhil
 
-LinkedIn: https://linkedin.com/in/nikhil-kumar-57b161199
 
-Portfolio: Add your portfolio link here
-
----
-
-## License
-
-This project is intended for educational and portfolio purposes.
